@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Web Swinger</title>
+<meta name="description" content="Web Swinger: a Flappy Bird style arcade game with an original web-slinging hero, drones, skins, shop and chiptune music.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="wrap"><div id="stage">
+<canvas id="c" width="400" height="600"></canvas>
+<div class="hud"><button class="btn" id="burger" aria-label="Menu">☰</button><button class="btn" id="pauseBtn" aria-label="Pause">❚❚</button></div>
+<div class="chip" style="left:12px">🪙 <span id="coins">0</span></div><div class="chip" style="right:12px">💠 <span id="toks">0</span></div>
+<div id="score">0</div><button class="btn" id="godBtn" style="display:none"></button><div id="toasts"></div>
+<div id="shade"></div>
+<div id="side"><h3 style="margin:0">Web Swinger</h3><div class="sm" id="bal"></div>
+<button class="m" id="mResume">▶ Resume</button><button class="m" id="mRestart">↻ Restart</button>
+<button class="m" data-p="set">⚙ Settings</button><button class="m" data-p="skin">🎭 Skins</button><button class="m" data-p="shop">🛒 Shop</button></div>
+<div class="ov hide" id="ready"><h1>WEB SWINGER</h1><div class="hint">Tap / Space to swing</div><button class="big" id="startBtn">START</button><div class="sm" id="bestR"></div><div class="ver">v<span class="vt"></span></div></div>
+<div class="ov hide" id="paused"><h1>PAUSED</h1><button class="big" id="resumeBtn">RESUME</button></div>
+<div class="ov hide" id="dead"><div class="card"><h1>CRASHED!</h1><div class="sm">SCORE</div><div class="sc" id="fs">0</div><div class="sm">BEST</div><div class="sc" id="fb">0</div><div class="sm" id="fe" style="margin:8px 0"></div><button class="big" id="again">TRY AGAIN</button></div></div>
+<div id="panel"><div id="ph"><span id="pt"></span><button class="btn" id="px">✕</button></div><div id="pb"></div></div>
+<div class="ov" id="load"><h1>WEB SWINGER</h1><div class="bar"><i id="lb"></i></div><div class="sm" id="lt">Spinning webs…</div><div class="ver">v<span class="vt"></span></div></div>
+</div></div>
+<script src="game.js"></script></body></html>
