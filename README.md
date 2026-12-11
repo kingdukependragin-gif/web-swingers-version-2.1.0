@@ -1,2 +1,6 @@
-# Web Swinger
-Static game. Deploy: push these files to GitHub, import the repo in Vercel (Framework: Other, no build command, output directory: root).
+# Web Swinger 
+
+# v2.1.0
+
+Is a fluffy bird inspired web-game by Micheal Anderson.
+
